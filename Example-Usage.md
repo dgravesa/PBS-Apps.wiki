@@ -119,7 +119,7 @@ The order of precedence for obtaining argument values is as follows:
 1. Command line argument (will not prompt user, see below)
 2. User prompt (leave blank to go to 3)
 3. Exported environment variable
-4. Default value or rule on app creation
+4. Default value or rule
 
 There are multiple ways to fill argument values.
 An argument may be set by exporting the argument as an environment variable before running the submission utility.
