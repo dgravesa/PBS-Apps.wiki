@@ -117,7 +117,7 @@ The command to submit jobs is `apps submit [app_name]`.
 The submission utility prompts users for argument values while providing defaults as an option.
 The order of precedence for obtaining argument values is as follows:
 1. Command line argument (will not prompt user, see below)
-2. User prompt (leave blank to use default)
+2. User prompt (leave blank to go to 3)
 3. Exported environment variable
 4. Default value or rule on app creation
 
